@@ -1,0 +1,17 @@
+{
+  "name": "apk-master-pc",
+  "version": "1.0.0",
+  "description": "Professional APK analysis and modification tool",
+  "main": "src/ui/main_window.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "test": "python -m pytest tests/"
+  },
+  "devDependencies": {
+    "electron": "^22.0.0",
+    "electron-builder": "^23.0.0"
+  },
+  "author": "APK Master Team",
+  "license": "MIT"
+}
